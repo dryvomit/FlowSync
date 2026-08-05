@@ -1,10 +1,10 @@
 "use client"
 
-import BarbershopHero from "@/components/templates/barbershop/Hero"
-import BarbershopHeader from "@/components/templates/barbershop/Header"
-import BarbershopServies from "@/components/templates/barbershop/Services"
+import BarbershopHero from "@/components/styling-barbershop/Hero"
+import BarbershopHeader from "@/components/styling-barbershop/Header"
+import BarbershopServies from "@/components/styling-barbershop/Services"
 import { barbershopConfig } from "@/config/barbershop"
-import BarbershopServices from "@/components/templates/barbershop/Services"
+import BarbershopServices from "@/components/styling-barbershop/Services"
 
 export default function BarbershopPreview() {
   return (

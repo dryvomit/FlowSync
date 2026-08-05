@@ -1,6 +1,6 @@
 "use client"
 
-import BaseHeader from "@/components/base/Header"
+import BaseHeader from "@/components/base-barbershop/Header"
 
 type BarbershopHeaderProps = {
   brandName: string
@@ -45,7 +45,7 @@ export default function BarbershopHeader({
               )}
               <span
                 style={{
-                  fontFamily: "'Bebas Neue', sans-serif",
+                  fontFamily: "var(--font-bebas), sans-serif",
                   color: "#F3EFE8",
                   fontSize: "22px",
                   letterSpacing: "0.08em",
@@ -59,7 +59,7 @@ export default function BarbershopHeader({
             <div className="flex items-center gap-8"
               style={{ color: "#F3EFE8", fontSize: "13px", opacity: 0.75 }}
             >
-              
+              <a
                 href={`tel:${phone}`}
                 style={{ transition: "color 300ms" }}
                 onMouseEnter={e => (e.currentTarget.style.color = "#B08B57")}

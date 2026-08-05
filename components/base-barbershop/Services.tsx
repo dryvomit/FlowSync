@@ -1,25 +1,19 @@
 "use client"
 
-type ServiceItem = {
-  name: string
-  price: string
-  duration: string
-}
-
-type ServicesProps = {
+type ServicesProps<T> = {
   title: string
-  items: ServiceItem[]
+  items: T[]
   renderServices: (props: {
     title: string
-    items: ServiceItem[]
+    items: T[]
   }) => React.ReactNode
 }
 
-export default function Services({
+export default function Services<T>({
   title,
   items,
   renderServices,
-}: ServicesProps) {
+}: ServicesProps<T>) {
   return (
     <>
       {renderServices({ title, items })}

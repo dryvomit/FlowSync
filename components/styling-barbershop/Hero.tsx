@@ -1,6 +1,6 @@
 "use client"
 
-import BaseHero from "@/components/base/Hero"
+import BaseHero from "@/components/base-barbershop/Hero"
 
 type BarbershopHeroProps = {
   headline: string
@@ -49,7 +49,7 @@ export default function BarbershopHero({
           >
             <p
               style={{
-                fontFamily: "'Bebas Neue', sans-serif",
+                fontFamily: "var(--font-bebas), sans-serif",
                 color: "#B08B57",
                 fontSize: "13px",
                 letterSpacing: "0.2em",
@@ -61,7 +61,7 @@ export default function BarbershopHero({
 
             <h1
               style={{
-                fontFamily: "'Bebas Neue', sans-serif",
+                fontFamily: "var(--font-bebas), sans-serif",
                 color: "#F3EFE8",
                 fontSize: "96px",
                 lineHeight: 0.95,
@@ -75,7 +75,7 @@ export default function BarbershopHero({
 
             <p
               style={{
-                fontFamily: "'Inter', sans-serif",
+                fontFamily: "var(--font-inter), sans-serif",
                 color: "#F3EFE8",
                 opacity: 0.6,
                 fontSize: "18px",
@@ -93,7 +93,7 @@ export default function BarbershopHero({
                 style={{
                   backgroundColor: "#B08B57",
                   color: "#0B0B0B",
-                  fontFamily: "'Inter', sans-serif",
+                  fontFamily: "var(--font-inter), sans-serif",
                   fontWeight: 600,
                   fontSize: "14px",
                   letterSpacing: "0.05em",
@@ -120,7 +120,7 @@ export default function BarbershopHero({
                 style={{
                   backgroundColor: "transparent",
                   color: "#F3EFE8",
-                  fontFamily: "'Inter', sans-serif",
+                  fontFamily: "var(--font-inter), sans-serif",
                   fontWeight: 500,
                   fontSize: "14px",
                   letterSpacing: "0.05em",
@@ -168,7 +168,7 @@ export default function BarbershopHero({
                   alignItems: "center",
                   justifyContent: "center",
                   color: "#B08B57",
-                  fontFamily: "'Bebas Neue', sans-serif",
+                  fontFamily: "var(--font-bebas), sans-serif",
                   fontSize: "18px",
                   letterSpacing: "0.2em",
                   opacity: 0.4,
